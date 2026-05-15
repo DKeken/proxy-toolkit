@@ -1,0 +1,10 @@
+# proxy-work and noise
+proxies/
+*.tsv
+*.txt
+!skills/**/*.md
+!skills/**/*.sh
+!skills/**/*.ts
+!README.md
+.DS_Store
+node_modules/
